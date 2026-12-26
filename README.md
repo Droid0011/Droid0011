@@ -4,7 +4,7 @@
  
 I have 9+ years of experience building, scaling and supporting production Android apps across telecom, e-commerce and healthcare. I currently lead 25+ developers on large-scale telecom field-service applications.
  
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodeWithShaluVerse-)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]([https://www.youtube.com/@CodeWithShaluVerse-](https://youtube.com/@codewithshaluverse?si=xH_XL7t677h6Nas7))
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shalu-gupta-android/)
 [![Topmate](https://img.shields.io/badge/Topmate-E44332?style=for-the-badge)](https://topmate.io/shalu_gupta11)
 [![LeetCode](https://img.shields.io/badge/LeetCode-B36F00?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Shaludroid/)
