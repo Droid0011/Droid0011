@@ -52,13 +52,9 @@ SendSuite Tracking Online (5K+ downloads) · Greenlam (10K+ downloads) · Pitney
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Droid0011&show_icons=true&theme=tokyonight&hide_border=true)
-![Streak](https://streak-stats.demolab.com/?user=Droid0011&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Droid0011&layout=compact&theme=tokyonight&hide_border=true)
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Droid0011&theme=tokyo-night&hide_border=true&area=true)
-
-
-![Keep working until you earn money even while you sleep.](./footer.svg)
+![GitHub stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
 
 </div>
+
+![Keep working until you earn money even while you sleep.](./footer.svg)
