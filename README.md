@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I’m Shalu Gupta 👋
 
-<!--
-**Droid0011/Droid0011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Android Engineer & Team Lead** · Noida, India
 
-Here are some ideas to get you started:
+I have 9+ years of experience building, scaling and supporting production Android apps across telecom, e-commerce and healthcare. I currently lead 25+ developers on large-scale telecom field-service applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shalu-gupta-android/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shaludroid/)
+[![YouTube](https://img.shields.io/badge/CodeWithShalu-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TechDroidVerse)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:droiddeveloperinfo@gmail.com)
+
+## Impact
+
+| ~90% | ~70% | 25+ | 15K+ |
+|:---:|:---:|:---:|:---:|
+| fewer crashes | more test coverage | developers led | Play Store downloads |
+
+## What I work on
+
+- **Android internals:** services, WorkManager, AlarmManager, FCM, Bluetooth, SMS, location and sensors
+- **Architecture:** Clean Architecture, MVVM, modularization, HLD/LLD
+- **Troubleshooting:** root-cause analysis of crashes, memory and performance issues
+- **Integration:** SSO, REST, SOAP, GraphQL and SMS gateways
+
+## Tech stack
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=black)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+**Also:** Coroutines, Flow, Room, Hilt/Dagger2, Retrofit, JUnit, Espresso, Azure DevOps, Bitrise
+
+## Certifications
+
+- Google Cloud Professional Engineer
+- Microsoft Azure Certification
+- Claude Certified Associate, Foundations (Anthropic, 2026)
+
+## Teaching
+
+I create Java, DSA and System Design interview prep content on **CodeWithShalu**.
